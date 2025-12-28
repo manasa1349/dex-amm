@@ -150,7 +150,7 @@ Liquidity providers receive their proportional share of the pool, including accu
 1. Clone the repository:
 
 ```bash
-git clone <your-repo-url>
+git clone https://github.com/manasa1349/dex-amm.git
 cd dex-amm
 ```
 
@@ -194,7 +194,7 @@ npm run compile
 npm test
 ```
 
-Docker execution is recommended and used for evaluation.
+Docker execution is recommended.
 
 ---
 
@@ -239,7 +239,7 @@ This implementation is designed for educational purposes and should undergo furt
 
 ## Testing & Verification
 
-Before submission, verify:
+Verify:
 
 ```bash
 docker-compose exec app npm run compile
